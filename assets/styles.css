@@ -1,32 +1,62 @@
 :root {
   color-scheme: light dark;
 
-  --bg: light-dark(#f8fafc, #0d1117);
-  --surface: light-dark(#ffffff, #161b22);
-  --surface-alt: light-dark(#f1f5f9, #1f2630);
-  --border: light-dark(#e2e8f0, #30363d);
-  --border-strong: light-dark(#cbd5e1, #484f58);
+  /* Refined GDGoC / Google Material-inspired light & deep-slate-navy dark surfaces */
+  --bg: light-dark(#f5f8fd, #0b1120);
+  --surface: light-dark(#ffffff, #111a2e);
+  --surface-alt: light-dark(#edf2fa, #18233c);
+  --border: light-dark(#dbe4f3, #253453);
+  --border-strong: light-dark(#b9c8e3, #384d78);
 
-  --text: light-dark(#0f172a, #e6edf3);
-  --text-muted: light-dark(#475569, #8b949e);
-  --text-subtle: light-dark(#64748b, #6e7681);
+  --text: light-dark(#172033, #e8eef9);
+  --text-muted: light-dark(#475569, #a5b4cf);
+  --text-subtle: light-dark(#64748b, #7d90b2);
 
-  --accent: light-dark(#1a73e8, #58a6ff);
-  --accent-soft: light-dark(#e8f0fe, rgba(56, 139, 253, 0.14));
+  /* Google Brand Shades */
+  --g-blue: light-dark(#1a73e8, #8ab4f8);
+  --g-blue-soft: light-dark(#e8f0fe, rgba(138, 180, 248, 0.14));
 
-  --easy-fg: light-dark(#137333, #3fb950);
-  --easy-bg: light-dark(#e6f4ea, rgba(63, 185, 80, 0.14));
+  --g-green: light-dark(#137333, #81c995);
+  --g-green-soft: light-dark(#e6f4ea, rgba(129, 201, 149, 0.14));
 
-  --medium-fg: light-dark(#b06000, #d29922);
-  --medium-bg: light-dark(#fef7e0, rgba(210, 153, 34, 0.15));
+  --g-yellow: light-dark(#b06000, #fdd663);
+  --g-yellow-soft: light-dark(#fef7e0, rgba(253, 214, 99, 0.15));
 
-  --hard-fg: light-dark(#c5221f, #f85149);
-  --hard-bg: light-dark(#fce8e6, rgba(248, 81, 73, 0.15));
+  --g-red: light-dark(#c5221f, #f28b82);
+  --g-red-soft: light-dark(#fce8e6, rgba(242, 139, 130, 0.15));
+
+  --accent: var(--g-blue);
+  --accent-soft: var(--g-blue-soft);
+
+  --easy-fg: var(--g-green);
+  --easy-bg: var(--g-green-soft);
+
+  --medium-fg: var(--g-yellow);
+  --medium-bg: var(--g-yellow-soft);
+
+  --hard-fg: var(--g-red);
+  --hard-bg: var(--g-red-soft);
 
   --radius: 12px;
   --radius-sm: 8px;
   --max-width: 1120px;
-  --shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow: 0 2px 6px rgba(23, 32, 51, 0.05);
+}
+
+/* Track-specific subtle accents per level page */
+body[data-level="Beginner"] {
+  --accent: var(--g-green);
+  --accent-soft: var(--g-green-soft);
+}
+
+body[data-level="Intermediate"] {
+  --accent: var(--g-yellow);
+  --accent-soft: var(--g-yellow-soft);
+}
+
+body[data-level="Advanced"] {
+  --accent: var(--g-red);
+  --accent-soft: var(--g-red-soft);
 }
 
 :root:has(> head > meta[name="color-scheme"][content="dark"]) {
@@ -84,6 +114,14 @@ a:hover {
   z-index: 20;
   background: var(--surface);
   border-block-end: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.site-header::before {
+  content: "";
+  display: block;
+  block-size: 3px;
+  background: linear-gradient(90deg, #4285f4 0%, #4285f4 25%, #ea4335 25%, #ea4335 50%, #fbbc04 50%, #fbbc04 75%, #34a853 75%, #34a853 100%);
 }
 
 .header-inner {
@@ -236,8 +274,9 @@ main {
 }
 
 .hero {
-  background: var(--surface);
+  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 160%);
   border: 1px solid var(--border);
+  border-block-start: 3px solid var(--accent);
   border-radius: var(--radius);
   padding: 2rem;
   margin-block-end: 2rem;
@@ -312,14 +351,15 @@ h3 {
 }
 
 .btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: light-dark(#1a73e8, #1a73e8);
+  border-color: light-dark(#1a73e8, #3b82f6);
   color: #ffffff;
 }
 
 .btn-primary:hover {
-  opacity: 0.92;
-  background: var(--accent);
+  background: light-dark(#1557b0, #1d4ed8);
+  border-color: light-dark(#1557b0, #2563eb);
+  opacity: 1;
 }
 
 /* Stats Strip */
@@ -337,6 +377,11 @@ h3 {
   padding: 1rem 1.15rem;
   box-shadow: var(--shadow);
 }
+
+.stat-card:nth-child(1) { border-block-start: 3px solid #4285f4; }
+.stat-card:nth-child(2) { border-block-start: 3px solid #34a853; }
+.stat-card:nth-child(3) { border-block-start: 3px solid #fbbc04; }
+.stat-card:nth-child(4) { border-block-start: 3px solid #ea4335; }
 
 .stat-value {
   font-size: 1.5rem;
@@ -369,6 +414,10 @@ h3 {
   gap: 0.85rem;
   box-shadow: var(--shadow);
 }
+
+.track-card:nth-child(1) { border-block-start: 3px solid #34a853; }
+.track-card:nth-child(2) { border-block-start: 3px solid #fbbc04; }
+.track-card:nth-child(3) { border-block-start: 3px solid #ea4335; }
 
 .track-card p {
   margin: 0;
@@ -427,8 +476,9 @@ h3 {
 
 /* Level Page Header & Progress */
 .level-header {
-  background: var(--surface);
+  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 180%);
   border: 1px solid var(--border);
+  border-block-start: 3px solid var(--accent);
   border-radius: var(--radius);
   padding: 1.5rem 1.75rem;
   margin-block-end: 1.25rem;
