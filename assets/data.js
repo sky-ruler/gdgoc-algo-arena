@@ -2547,8 +2547,8 @@ window.ALGO_ARENA_DATA = {
       "set_b_concept_summary": "Choose next candidates with `used[]` tracking, reuse current indices up to a target sum, and branch only on valid palindrome prefixes.",
       "set_b_concept_videos": "https://www.youtube.com/watch?v=DKCbsiDBN6c; https://www.youtube.com/watch?v=eQCS_v3bw0Q",
       "set_b_concept_docs": "https://www.geeksforgeeks.org/dsa/backtracking-algorithms/; https://visualgo.net/en/recursion",
-      "youtube_videos": "https://www.youtube.com/watch?v=XHjrJHNYUm4; https://www.youtube.com/watch?v=un6PLygfXrA; https://www.youtube.com/watch?v=DKCbsiDBN6c; https://www.youtube.com/watch?v=AxNNVECce8c; https://www.youtube.com/watch?v=eQCS_v3bw0Q; https://www.youtube.com/watch?v=yVdKa8dnKiE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=Vn2v6ajA7U0; https://www.youtube.com/watch?v=YK78FU5Ffjw; https://www.youtube.com/watch?v=OyZFFqQtu98; https://www.youtube.com/watch?v=WBgsABoClE0",
-      "set_a_videos": "https://www.youtube.com/watch?v=yVdKa8dnKiE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=Vn2v6ajA7U0",
+      "youtube_videos": "https://www.youtube.com/watch?v=XHjrJHNYUm4; https://www.youtube.com/watch?v=un6PLygfXrA; https://www.youtube.com/watch?v=DKCbsiDBN6c; https://www.youtube.com/watch?v=AxNNVECce8c; https://www.youtube.com/watch?v=eQCS_v3bw0Q; https://www.youtube.com/watch?v=kvRjNm4rVBE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=Vn2v6ajA7U0; https://www.youtube.com/watch?v=YK78FU5Ffjw; https://www.youtube.com/watch?v=OyZFFqQtu98; https://www.youtube.com/watch?v=WBgsABoClE0",
+      "set_a_videos": "https://www.youtube.com/watch?v=kvRjNm4rVBE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=Vn2v6ajA7U0",
       "set_b_videos": "https://www.youtube.com/watch?v=YK78FU5Ffjw; https://www.youtube.com/watch?v=OyZFFqQtu98; https://www.youtube.com/watch?v=WBgsABoClE0"
     },
     {
@@ -2684,8 +2684,8 @@ window.ALGO_ARENA_DATA = {
       "learn_doc_label": "GFG: Prefix Sum Technique (C++/Java/Py)",
       "solution_video_url": "https://www.youtube.com/watch?v=fFJaIDUKDoA",
       "solution_video_label": "Solution Video: LC 1480 Running Sum of 1d Array — Knowledge Center (C++, Java, Python)",
-      "solution_doc_url": "https://www.geeksforgeeks.org/dsa/understanding-prefix-sums/",
-      "solution_doc_label": "GFG: Prefix Sum Technique (C++/Java/Py)"
+      "solution_doc_url": "https://algo.monster/liteproblems/1480",
+      "solution_doc_label": "AlgoMonster: LC 1480 Running Sum (C++/Java/Py)"
     },
     "Beginner:W1-A2": {
       "slot": "W1-A2",
@@ -3606,8 +3606,8 @@ window.ALGO_ARENA_DATA = {
       "learn_video_label": "Concept (Agnostic): Recursion & Call Stack Theory (Abdul Bari)",
       "learn_doc_url": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/",
       "learn_doc_label": "GFG: Introduction to Recursion (C++/Java/Py)",
-      "solution_video_url": "https://www.youtube.com/watch?v=yVdKa8dnKiE",
-      "solution_video_label": "Solution Video: LC 509 Fibonacci Number — take U forward",
+      "solution_video_url": "https://www.youtube.com/watch?v=kvRjNm4rVBE",
+      "solution_video_label": "Solution Video: LC 509 Fibonacci Number — takeUforward (C++/Java Recursion)",
       "solution_doc_url": "https://walkccc.me/LeetCode/problems/509/",
       "solution_doc_label": "Walkccc: LC 509 Fibonacci (C++/Java/Py)"
     },
@@ -4168,8 +4168,8 @@ window.ALGO_ARENA_DATA = {
       "learn_doc_label": "CP-Algorithms: Prefix Function & LPS Theory",
       "solution_video_url": "https://www.youtube.com/watch?v=JEpzIoudXVo",
       "solution_video_label": "Solution Video: LC 1392 Longest Happy Prefix — Raman Bhari (KMP LPS Table)",
-      "solution_doc_url": "https://cp-algorithms.com/string/prefix-function.html",
-      "solution_doc_label": "CP-Algorithms: Prefix Function / KMP (C++ + Math)"
+      "solution_doc_url": "https://algo.monster/liteproblems/1392",
+      "solution_doc_label": "AlgoMonster: LC 1392 Longest Happy Prefix (C++/Java/Py)"
     },
     "Advanced:W6-B3": {
       "slot": "W6-B3",
@@ -4286,8 +4286,9 @@ window.ALGO_ARENA_DATA = {
     "https://www.geeksforgeeks.org/dsa/priority-queue-set-1-introduction/": "GFG: Priority Queue Basics (C++/Java/Py)",
     "https://visualgo.net/en/heap": "VisuAlgo: Binary Heap Visualizer",
     "https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/": "GFG: KMP Prefix Function (C++/Java/Py)",
-    "https://cp-algorithms.com/string/prefix-function.html": "CP-Algorithms: Prefix Function / KMP (C++ + Math)",
+    "https://cp-algorithms.com/string/prefix-function.html": "CP-Algorithms: Prefix Function & LPS Theory",
     "https://www.youtube.com/watch?v=fFJaIDUKDoA": "Solution Video: LC 1480 Running Sum of 1d Array — Knowledge Center (C++, Java, Python)",
+    "https://algo.monster/liteproblems/1480": "AlgoMonster: LC 1480 Running Sum (C++/Java/Py)",
     "https://www.youtube.com/watch?v=bYWLJb3vCWY": "Solution Video: LC 485 Max Consecutive Ones — take U forward",
     "https://neetcode.io/solutions/max-consecutive-ones": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 485",
     "https://www.youtube.com/watch?v=eMSfBgbiEjk": "Solution Video: LC 121 Best Time to Buy and Sell Stock — takeUforward (C++ | Java)",
@@ -4431,7 +4432,7 @@ window.ALGO_ARENA_DATA = {
     "https://www.geeksforgeeks.org/dsa/find-the-next-greater-element-in-a-circular-array/": "GFG: Circular Next Greater Element (C++/Java/Py)",
     "https://www.youtube.com/watch?v=qB0zZpBJlh8": "Solution Video: LC 394 Decode String — NeetCode (Visual Dry-Run + Walkthrough)",
     "https://neetcode.io/solutions/decode-string": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 394",
-    "https://www.youtube.com/watch?v=yVdKa8dnKiE": "Solution Video: LC 509 Fibonacci Number — take U forward",
+    "https://www.youtube.com/watch?v=kvRjNm4rVBE": "Solution Video: LC 509 Fibonacci Number — takeUforward (C++/Java Recursion)",
     "https://walkccc.me/LeetCode/problems/509/": "Walkccc: LC 509 Fibonacci (C++/Java/Py)",
     "https://www.youtube.com/watch?v=REOH22Xwdkk": "Solution Video: LC 78 Subsets — NeetCode (Visual Dry-Run + Walkthrough)",
     "https://neetcode.io/solutions/subsets": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 78",
@@ -4523,6 +4524,7 @@ window.ALGO_ARENA_DATA = {
     "https://www.youtube.com/watch?v=4RACzI5-du8": "Solution Video: LC 647 Palindromic Substrings — NeetCode (Visual Dry-Run + Walkthrough)",
     "https://neetcode.io/solutions/palindromic-substrings": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 647",
     "https://www.youtube.com/watch?v=JEpzIoudXVo": "Solution Video: LC 1392 Longest Happy Prefix — Raman Bhari (KMP LPS Table)",
+    "https://algo.monster/liteproblems/1392": "AlgoMonster: LC 1392 Longest Happy Prefix (C++/Java/Py)",
     "https://www.youtube.com/watch?v=taYRJf-M25I": "Solution Video: LC 30 Substring with Concatenation of All Words — Techdose",
     "https://www.geeksforgeeks.org/dsa/find-starting-indices-substrings-string-s-made-concatenating-words-listl/": "GFG: Concatenation of All Words (C++/Java/Py)"
   }
