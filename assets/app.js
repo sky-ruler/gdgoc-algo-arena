@@ -231,10 +231,10 @@
   }
 
   function renderLinkList(semiStr) {
-    const urls = semiStr.split(";").map((s) => s.trim()).filter(Boolean);
+    const urls = (semiStr || "").split(";").map((s) => s.trim()).filter(Boolean);
     const ul = el("ul", { className: "resource-list" });
     for (const u of urls) {
-      const label = URL_LABELS[u] || u;
+      const label = (DATA && DATA.url_labels && DATA.url_labels[u]) || URL_LABELS[u] || u;
       ul.appendChild(
         el("li", null, el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, label))
       );
@@ -421,6 +421,26 @@
       }
       body.appendChild(topicRow);
 
+      const qt = DATA && DATA.question_tutorials && DATA.question_tutorials[key];
+      if (qt && qt.video_url) {
+        const videoName = (DATA.url_labels && DATA.url_labels[qt.video_url]) || "Video Walkthrough";
+        const wtChildren = [
+          el("strong", { textContent: "Walkthrough: " }),
+          el("a", { href: qt.video_url, target: "_blank", rel: "noopener noreferrer" }, videoName),
+        ];
+        if (qt.article_url) {
+          wtChildren.push(" · ");
+          wtChildren.push(
+            el(
+              "a",
+              { href: qt.article_url, target: "_blank", rel: "noopener noreferrer" },
+              qt.article_label || "Written Guide"
+            )
+          );
+        }
+        body.appendChild(el("div", { className: "problem-walkthrough" }, wtChildren));
+      }
+
       const detailsBody = el("div", { className: "problem-details-body" }, [
         el("div", null, [el("strong", { textContent: "Intended Approach: " }), q.approach]),
         el("div", { style: "margin-top:0.25rem" }, [
@@ -527,11 +547,16 @@
         weekPanel.appendChild(secA);
         weekPanel.appendChild(secB);
       } else if (wRes) {
+        const basicsCard = el("div", { className: "resource-card" }, [
+          el("h3", { textContent: "1. Start Here: Concepts & Basics" }),
+          el("p", { textContent: wRes.concepts_to_learn_first }),
+        ]);
+        if (wRes.foundational_videos) {
+          basicsCard.appendChild(renderLinkList(wRes.foundational_videos));
+        }
+
         const grid = el("div", { className: "resource-grid" }, [
-          el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "1. Concepts to Learn First" }),
-            el("p", { textContent: wRes.concepts_to_learn_first }),
-          ]),
+          basicsCard,
           el("div", { className: "resource-card" }, [
             el("h3", { textContent: "2. W3Schools & Language Basics" }),
             renderLinkList(wRes.w3schools_or_docs),
@@ -541,11 +566,11 @@
             renderLinkList(wRes.interactive_or_article),
           ]),
           el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "4. Set A — Core Concept Videos" }),
+            el("h3", { textContent: "4. Set A (A1–A3) — Problem Walkthroughs" }),
             renderLinkList(wRes.set_a_videos || wRes.youtube_videos),
           ]),
           el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "5. Set B — Pattern & Application Videos" }),
+            el("h3", { textContent: "5. Set B (B1–B3) — Problem Walkthroughs" }),
             renderLinkList(wRes.set_b_videos || wRes.youtube_videos),
           ]),
         ]);
