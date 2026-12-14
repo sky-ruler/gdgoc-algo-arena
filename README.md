@@ -3,6 +3,7 @@
 Static, concept-first 6-week Data Structures & Algorithms portal and curriculum repository for **Algo Arena**, organized by **Google Developer Groups on Campus (GDGoC), ITER, SOA**.
 
 - **Live Portal:** https://sky-ruler.github.io/gdgoc-algo-arena/
+- **Complete PDF Dossier (Proposal + 108 Problems + Resources + Audit):** [ALGO_ARENA_COMPLETE_DOCUMENTATION.pdf](ALGO_ARENA_COMPLETE_DOCUMENTATION.pdf)
 - **Official Proposal (for Approval):** [ALGO_ARENA_PROJECT_PROPOSAL.md](ALGO_ARENA_PROJECT_PROPOSAL.md) (or `proposal.html` on the live site)
 
 ## Structure
