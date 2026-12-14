@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const s = localStorage.getItem("color-scheme");
+      if (s === "light" || s === "dark") document.querySelector('meta[name="color-scheme"]').content = s;
+    } catch {}
+  </script>
+  <title>Official Project Proposal — Algo Arena (GDGoC ITER, SOA)</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dots" aria-hidden="true">
+          <span class="dot-blue"></span><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+        </span>
+        <span>Algo Arena</span>
+        <span class="brand-sub">GDGoC ITER, SOA</span>
+      </a>
+      <div class="nav-wrap">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="beginner.html">Beginner</a>
+          <a href="intermediate.html">Intermediate</a>
+          <a href="advanced.html">Advanced</a>
+          <a href="proposal.html" aria-current="page">Official Proposal</a>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Project Approval Document · GDGoC ITER, SOA</div>
+      <h1>Algo Arena — 6-Week Structured DSA &amp; Problem-Solving Programme</h1>
+      <p class="lead">
+        Official curriculum specification, academic workload justification, verified problem audit, and resource plan submitted for faculty and institutional approval.
+      </p>
+      <div class="hero-actions no-print">
+        <button id="print-proposal-btn" class="btn btn-primary" type="button">Print / Save as PDF</button>
+        <a class="btn" href="index.html">Back to Student Portal</a>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>1. Executive Summary</h2>
+      <p style="margin:0;color:var(--text-muted)">
+        <strong>Algo Arena</strong> is an online, 6-week, concept-first coding initiative organized by <strong>Google Developer Groups on Campus (GDGoC), ITER, Siksha 'O' Anusandhan (SOA)</strong>. Rather than running a single unguided contest that leaves first- and second-year beginners behind, Algo Arena separates students into three progressive skill tracks (<strong>Beginner</strong>, <strong>Intermediate</strong>, and <strong>Advanced</strong>) paired with curated free learning resources each week so every participant genuinely learns new algorithmic concepts alongside academic coursework.
+      </p>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. Programme Objectives &amp; Pedagogical Design</h2>
+      <ul>
+        <li><strong>Inclusive Skill Progression:</strong> Complete beginners start from basic loops and arrays and progress to hashing, two pointers, sorting, binary search, and matrices by Week 6.</li>
+        <li><strong>Concept-First Structure:</strong> Each week pairs curated learning modules (W3Schools, VisuAlgo, GeeksforGeeks, CP-Algorithms, and verified YouTube playlists) with 6 problems split into <strong>Set A</strong> (core pattern mastery) and <strong>Set B</strong> (applied variations).</li>
+        <li><strong>Academic Workload Guardrails:</strong> Weekly problem counts are capped at 6 problems/week (~3.0 hrs Beginner, ~4.0–4.25 hrs Intermediate, ~4.75–5.0 hrs Advanced) so students balance university classes and labs without burnout.</li>
+        <li><strong>Zero Financial Barrier:</strong> 100% of the 108 LeetCode problems and all 18 weekly learning modules are free-tier (no paid subscriptions or premium problems).</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. Track Allocation &amp; Point System</h2>
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="Track Summary">
+        <table>
+          <thead>
+            <tr>
+              <th>Track</th>
+              <th>Target Audience</th>
+              <th>Problems (6 wks × 6)</th>
+              <th>Difficulty Mix</th>
+              <th>Total Points</th>
+              <th>Weekly Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Beginner</th>
+              <td>1st/2nd yr students knowing loops &amp; conditionals</td>
+              <td>36</td>
+              <td>36 Easy</td>
+              <td>3,600 (100/Easy)</td>
+              <td>~3.0 hrs/wk</td>
+            </tr>
+            <tr>
+              <th>Intermediate</th>
+              <td>Students solving Easy problems comfortably</td>
+              <td>36</td>
+              <td>8 Easy, 28 Medium</td>
+              <td>6,400 (200/Med)</td>
+              <td>~4.0–4.25 hrs/wk</td>
+            </tr>
+            <tr>
+              <th>Advanced</th>
+              <td>Competitive/placement-focused Medium solvers</td>
+              <td>36</td>
+              <td>27 Medium, 9 Hard</td>
+              <td>8,100 (300/Hard)</td>
+              <td>~4.75–5.0 hrs/wk</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <td>All participating students across ITER, SOA</td>
+              <td>108 Unique</td>
+              <td>44 Easy, 55 Med, 9 Hard</td>
+              <td>18,100</td>
+              <td>6 Weeks Online</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. Six-Week Curriculum Matrix</h2>
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="Weekly Curriculum Matrix">
+        <table>
+          <thead>
+            <tr>
+              <th>Week</th>
+              <th>Beginner Track</th>
+              <th>Intermediate Track</th>
+              <th>Advanced Track</th>
+            </tr>
+          </thead>
+          <tbody id="proposal-matrix-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. Quality Assurance, Verification &amp; Governance</h2>
+      <ul>
+        <li><strong>Live Verification:</strong> All 108 problem IDs, titles, URLs, difficulties, topic tags, free-tier status, and acceptance rates were verified directly against LeetCode's live GraphQL API.</li>
+        <li><strong>Strict Scope Discipline:</strong> Every problem was screened against cumulative weekly tool boundaries (no disallowed linked lists, trees, graphs, tries, or table-based DP; any multi-tag problem has a verified allowed approach documented).</li>
+        <li><strong>Zero Repetition:</strong> All 108 problems are globally unique across Beginner, Intermediate, and Advanced tracks.</li>
+        <li><strong>Automated Audit:</strong> All 13 structural and pedagogical checklist rules passed (<strong>13/13 PASS</strong>, 0 unverified rows, 0 premium rows; documented in <code>algo_arena_audit.md</code>).</li>
+        <li><strong>Zero Infrastructure Cost:</strong> Static frontend portal runs cleanly on GitHub Pages, Vercel, or local campus browsers with no backend database or licensing fees.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>6. Institutional Approval &amp; Sign-Off</h2>
+      <p style="margin:0;color:var(--text-muted)">
+        Submitted by the <strong>GDGoC ITER, SOA Technical &amp; DSA Team</strong> for review and approval.
+      </p>
+      <div class="signoff-grid">
+        <div class="signoff-box">
+          <div class="signoff-line"></div>
+          <strong>GDGoC Campus Lead</strong>
+          <div class="signoff-field"><span>Name &amp; Date:</span><span class="signoff-blank"></span></div>
+        </div>
+        <div class="signoff-box">
+          <div class="signoff-line"></div>
+          <strong>Faculty Advisor (GDGoC ITER)</strong>
+          <div class="signoff-field"><span>Name &amp; Date:</span><span class="signoff-blank"></span></div>
+        </div>
+        <div class="signoff-box">
+          <div class="signoff-line"></div>
+          <strong>Head of Department / Dean</strong>
+          <div class="signoff-field"><span>Signature &amp; Seal:</span><span class="signoff-blank"></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>GDGoC ITER, SOA · Algo Arena Official Project Proposal</span>
+      <span><a href="index.html">Return to Overview</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const s = localStorage.getItem("color-scheme");
+      if (s === "light" || s === "dark") document.querySelector('meta[name="color-scheme"]').content = s;
+    } catch {}
+  </script>
+  <title>Intermediate Track — Algo Arena</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-level="Intermediate">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dots" aria-hidden="true">
+          <span class="dot-blue"></span><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+        </span>
+        <span>Algo Arena</span>
+        <span class="brand-sub">GDGoC ITER, SOA</span>
+      </a>
+      <div class="nav-wrap">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="beginner.html">Beginner</a>
+          <a href="intermediate.html" aria-current="page">Intermediate</a>
+          <a href="advanced.html">Advanced</a>
+          <a href="proposal.html">Official Proposal</a>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="level-app"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Intermediate Track · 8 Easy, 28 Medium · 6,400 pts</span>
+      <span><a href="advanced.html">Next: Advanced Track &rarr;</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
