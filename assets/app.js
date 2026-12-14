@@ -238,7 +238,6 @@
     header.appendChild(
       el("div", { className: "level-header-top" }, [
         el("div", null, [
-          el("div", { className: "eyebrow", textContent: `GDGoC ITER, SOA · Algo Arena` }),
           el("h1", { textContent: meta.title }),
           el("p", { className: "lead", textContent: meta.subtitle }),
           el("div", { className: "week-bar-meta", style: "margin-top:0.75rem" }, [
