@@ -1,31 +1,31 @@
 :root {
   color-scheme: light dark;
 
-  /* Authentic Google neutral surfaces (no AI blue/purple tint) */
-  --bg: light-dark(#fafafa, #121214);
-  --surface: light-dark(#ffffff, #1b1c1f);
-  --surface-alt: light-dark(#f1f3f4, #24262a);
-  --border: light-dark(#dadce0, #32353b);
-  --border-strong: light-dark(#bdc1c6, #474b53);
+  /* Warm pastel off-white paper palette in light mode; clean dark charcoal in dark mode */
+  --bg: light-dark(#f4f1ea, #121214);
+  --surface: light-dark(#faf8f2, #1b1c1f);
+  --surface-alt: light-dark(#ece7dc, #24262a);
+  --border: light-dark(#ddd6c8, #32353b);
+  --border-strong: light-dark(#c5bdb0, #474b53);
 
-  --text: light-dark(#202124, #e8eaed);
-  --text-muted: light-dark(#5f6368, #9aa0a6);
-  --text-subtle: light-dark(#70757a, #80868b);
+  --text: light-dark(#24221e, #e8eaed);
+  --text-muted: light-dark(#5b564e, #9aa0a6);
+  --text-subtle: light-dark(#6c665c, #80868b);
 
   /* GDGoC / Google semantic shades (used only for actions, states, and track badges) */
-  --g-blue: light-dark(#1a73e8, #8ab4f8);
-  --g-blue-solid: light-dark(#1a73e8, #669df6);
-  --g-blue-on-solid: light-dark(#ffffff, #121214);
-  --g-blue-soft: light-dark(#e8f0fe, #1b283c);
+  --g-blue: light-dark(#1a66cc, #8ab4f8);
+  --g-blue-solid: light-dark(#1a66cc, #669df6);
+  --g-blue-on-solid: light-dark(#faf8f2, #121214);
+  --g-blue-soft: light-dark(#e6edf5, #1b283c);
 
-  --g-green: light-dark(#137333, #81c995);
-  --g-green-soft: light-dark(#e6f4ea, #16281d);
+  --g-green: light-dark(#146c32, #81c995);
+  --g-green-soft: light-dark(#e5efe6, #16281d);
 
-  --g-yellow: light-dark(#b06000, #fdd663);
-  --g-yellow-soft: light-dark(#fef7e0, #2b2312);
+  --g-yellow: light-dark(#9c5600, #fdd663);
+  --g-yellow-soft: light-dark(#f5eedc, #2b2312);
 
-  --g-red: light-dark(#c5221f, #f28b82);
-  --g-red-soft: light-dark(#fce8e6, #2c1818);
+  --g-red: light-dark(#b9221f, #f28b82);
+  --g-red-soft: light-dark(#f5e6e3, #2c1818);
 
   --accent: var(--g-blue);
   --accent-soft: var(--g-blue-soft);
@@ -86,12 +86,40 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
+  background-color: var(--bg);
   color: var(--text);
   font-size: 0.9375rem; /* 15px */
   min-block-size: 100dvh;
   display: flex;
   flex-direction: column;
+}
+
+/* Tactile matte cotton-paper fiber texture (light mode only, zero print overhead) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+  display: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.32 0 0 0 0 0.28 0 0 0 0 0.21 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="dark"])) body::before {
+    display: block;
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) body::before {
+  display: block;
+}
+
+@media print {
+  body::before {
+    display: none !important;
+  }
 }
 
 ::selection {
