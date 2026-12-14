@@ -662,12 +662,36 @@ main {
   justify-content: space-between;
   align-items: baseline;
   gap: 0.5rem;
-  margin-block-end: 0.75rem;
+  margin-block-end: 0.55rem;
 }
 
 .set-heading span {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+.set-study-strip {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.95rem;
+  margin-block-end: 0.8rem;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.set-study-strip strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.set-study-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.83rem;
 }
 
 .problem-list {

@@ -421,33 +421,52 @@
       }
       body.appendChild(topicRow);
 
-      const qt = DATA && DATA.question_tutorials && DATA.question_tutorials[key];
-      if (qt && qt.video_url) {
-        const videoName = (DATA.url_labels && DATA.url_labels[qt.video_url]) || "Video Walkthrough";
-        const wtChildren = [
-          el("strong", { textContent: "Walkthrough: " }),
-          el("a", { href: qt.video_url, target: "_blank", rel: "noopener noreferrer" }, videoName),
+      const qm = DATA && DATA.question_modules && DATA.question_modules[key];
+      if (qm) {
+        const learnChildren = [
+          el("strong", { textContent: `Learn Concept (${qm.concept_name}): ` }),
+          el(
+            "a",
+            { href: qm.learn_video_url, target: "_blank", rel: "noopener noreferrer" },
+            (DATA.url_labels && DATA.url_labels[qm.learn_video_url]) || qm.learn_video_label || "Concept Video"
+          ),
+          " · ",
+          el(
+            "a",
+            { href: qm.learn_doc_url, target: "_blank", rel: "noopener noreferrer" },
+            (DATA.url_labels && DATA.url_labels[qm.learn_doc_url]) || qm.learn_doc_label || "Concept Guide"
+          ),
         ];
-        if (qt.article_url) {
-          wtChildren.push(" · ");
-          wtChildren.push(
-            el(
-              "a",
-              { href: qt.article_url, target: "_blank", rel: "noopener noreferrer" },
-              qt.article_label || "Written Guide"
-            )
-          );
-        }
-        body.appendChild(el("div", { className: "problem-walkthrough" }, wtChildren));
+        body.appendChild(el("div", { className: "problem-walkthrough" }, learnChildren));
       }
 
       const detailsBody = el("div", { className: "problem-details-body" }, [
         el("div", null, [el("strong", { textContent: "Intended Approach: " }), q.approach]),
+      ]);
+      if (qm && qm.solution_video_url) {
+        detailsBody.appendChild(
+          el("div", { style: "margin-top:0.35rem" }, [
+            el("strong", { textContent: "Solution Walkthrough: " }),
+            el(
+              "a",
+              { href: qm.solution_video_url, target: "_blank", rel: "noopener noreferrer" },
+              (DATA.url_labels && DATA.url_labels[qm.solution_video_url]) || qm.solution_video_label || "Video Solution"
+            ),
+            " · ",
+            el(
+              "a",
+              { href: qm.solution_doc_url, target: "_blank", rel: "noopener noreferrer" },
+              (DATA.url_labels && DATA.url_labels[qm.solution_doc_url]) || qm.solution_doc_label || "C++ / Java / Python Code"
+            ),
+          ])
+        );
+      }
+      detailsBody.appendChild(
         el("div", { style: "margin-top:0.25rem" }, [
           el("strong", { textContent: "LeetCode Tags: " }),
           q.lc_topic_tags,
-        ]),
-      ]);
+        ])
+      );
       if (q.notes) {
         detailsBody.appendChild(
           el("div", { style: "margin-top:0.25rem" }, [el("strong", { textContent: "Audit Note: " }), q.notes])
@@ -456,7 +475,7 @@
 
       body.appendChild(
         el("details", { className: "problem-details" }, [
-          el("summary", { textContent: "Approach & Metadata" }),
+          el("summary", { textContent: "Approach, Metadata & Solution" }),
           detailsBody,
         ])
       );
@@ -528,11 +547,27 @@
         const setA = wQuestions.filter((q) => q.set === "A");
         const setB = wQuestions.filter((q) => q.set === "B");
 
+        function buildSetStrip(labelPrefix, title, summary, vidsStr, docsStr) {
+          if (!title) return null;
+          const urls = `${vidsStr || ""};${docsStr || ""}`.split(";").map((s) => s.trim()).filter(Boolean);
+          const linkRow = el("div", { className: "set-study-links" });
+          urls.forEach((u, idx) => {
+            if (idx > 0) linkRow.appendChild(document.createTextNode(" · "));
+            const lbl = (DATA && DATA.url_labels && DATA.url_labels[u]) || URL_LABELS[u] || u;
+            linkRow.appendChild(el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, lbl));
+          });
+          return el("div", { className: "set-study-strip" }, [
+            el("div", null, [el("strong", { textContent: `${labelPrefix}: ${title} — ` }), summary]),
+            linkRow,
+          ]);
+        }
+
         const secA = el("section", { className: "set-section" }, [
           el("div", { className: "set-heading" }, [
             el("h3", { textContent: "Set A — Core Concepts (A1–A3)" }),
             el("span", { textContent: "Learn & apply the week's primary pattern" }),
           ]),
+          wRes ? buildSetStrip("Set A Learning Module", wRes.set_a_concept_title, wRes.set_a_concept_summary, wRes.set_a_concept_videos, wRes.set_a_concept_docs) : null,
           el("div", { className: "problem-list" }, setA.map(renderProblemCard)),
         ]);
 
@@ -541,6 +576,7 @@
             el("h3", { textContent: "Set B — Variations & Application (B1–B3)" }),
             el("span", { textContent: "Recognize the pattern in new contexts" }),
           ]),
+          wRes ? buildSetStrip("Set B Learning Module", wRes.set_b_concept_title, wRes.set_b_concept_summary, wRes.set_b_concept_videos, wRes.set_b_concept_docs) : null,
           el("div", { className: "problem-list" }, setB.map(renderProblemCard)),
         ]);
 
@@ -548,31 +584,33 @@
         weekPanel.appendChild(secB);
       } else if (wRes) {
         const basicsCard = el("div", { className: "resource-card" }, [
-          el("h3", { textContent: "1. Start Here: Concepts & Basics" }),
+          el("h3", { textContent: "1. Week Foundation Basics" }),
           el("p", { textContent: wRes.concepts_to_learn_first }),
         ]);
         if (wRes.foundational_videos) {
           basicsCard.appendChild(renderLinkList(wRes.foundational_videos));
         }
 
+        const setACard = el("div", { className: "resource-card" }, [
+          el("h3", { textContent: `3. Set A Module: ${wRes.set_a_concept_title || "Core Concepts"}` }),
+          el("p", { textContent: wRes.set_a_concept_summary || "" }),
+          renderLinkList(`${wRes.set_a_concept_videos || ""}; ${wRes.set_a_concept_docs || ""}; ${wRes.set_a_videos || ""}`),
+        ]);
+
+        const setBCard = el("div", { className: "resource-card" }, [
+          el("h3", { textContent: `4. Set B Module: ${wRes.set_b_concept_title || "Pattern Application"}` }),
+          el("p", { textContent: wRes.set_b_concept_summary || "" }),
+          renderLinkList(`${wRes.set_b_concept_videos || ""}; ${wRes.set_b_concept_docs || ""}; ${wRes.set_b_videos || ""}`),
+        ]);
+
         const grid = el("div", { className: "resource-grid" }, [
           basicsCard,
           el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "2. W3Schools & Language Basics" }),
+            el("h3", { textContent: "2. W3Schools (DSA / C++ / Java)" }),
             renderLinkList(wRes.w3schools_or_docs),
           ]),
-          el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "3. Visualizers & Reference Articles" }),
-            renderLinkList(wRes.interactive_or_article),
-          ]),
-          el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "4. Set A (A1–A3) — Problem Walkthroughs" }),
-            renderLinkList(wRes.set_a_videos || wRes.youtube_videos),
-          ]),
-          el("div", { className: "resource-card" }, [
-            el("h3", { textContent: "5. Set B (B1–B3) — Problem Walkthroughs" }),
-            renderLinkList(wRes.set_b_videos || wRes.youtube_videos),
-          ]),
+          setACard,
+          setBCard,
         ]);
         weekPanel.appendChild(grid);
       }
