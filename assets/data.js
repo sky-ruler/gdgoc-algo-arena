@@ -2318,7 +2318,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "1D array indexing, running sum accumulation, running min/max, prefix sum array",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_intro.php; https://www.w3schools.com/dsa/dsa_data_arrays.php; https://www.w3schools.com/cpp/cpp_arrays.asp; https://www.w3schools.com/java/java_arrays.asp",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0rENwdL0nEH0uGom9no0nyB; https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ"
+      "youtube_videos": "https://www.youtube.com/watch?v=n60Dn0UsbEk; https://www.youtube.com/watch?v=37E9ckMDdTk; https://www.youtube.com/watch?v=1pkOgXD63yU",
+      "set_a_videos": "https://www.youtube.com/watch?v=n60Dn0UsbEk; https://www.youtube.com/watch?v=1pkOgXD63yU",
+      "set_b_videos": "https://www.youtube.com/watch?v=37E9ckMDdTk"
     },
     {
       "level": "Beginner",
@@ -2327,7 +2329,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "String traversal, ASCII characters, palindrome check, fixed 26/128 frequency arrays",
       "w3schools_or_docs": "https://www.w3schools.com/python/python_strings.asp; https://www.w3schools.com/cpp/cpp_strings.asp; https://www.w3schools.com/java/java_strings.asp; https://www.w3schools.com/dsa/dsa_timecomplexity_theory.php",
       "interactive_or_article": "https://www.w3schools.com/dsa/dsa_timecomplexity_theory.php",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ; https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+      "youtube_videos": "https://www.youtube.com/watch?v=9UtInBqnCgA; https://www.youtube.com/watch?v=jJXJ16kPFWg",
+      "set_a_videos": "https://www.youtube.com/watch?v=9UtInBqnCgA",
+      "set_b_videos": "https://www.youtube.com/watch?v=jJXJ16kPFWg"
     },
     {
       "level": "Beginner",
@@ -2336,7 +2340,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "O(1) membership via Hash Set, key-value frequency and last-seen lookup via Hash Map",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_theory_hashtables.php; https://www.w3schools.com/dsa/dsa_data_hashsets.php; https://www.w3schools.com/dsa/dsa_data_hashmaps.php; https://www.w3schools.com/python/python_dictionaries.asp; https://www.w3schools.com/python/python_sets.asp",
       "interactive_or_article": "https://visualgo.net/en/hashtable",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz; https://www.youtube.com/playlist?list=PLot-Xpze53ldVwtstag2TL4HQhAnC8ATf"
+      "youtube_videos": "https://www.youtube.com/watch?v=KEs5UyBJ39g; https://www.youtube.com/watch?v=3OamzN90kPg; https://www.youtube.com/watch?v=KLlXCFG5TnA; https://www.youtube.com/watch?v=WnPLSRLSANE",
+      "set_a_videos": "https://www.youtube.com/watch?v=KEs5UyBJ39g; https://www.youtube.com/watch?v=3OamzN90kPg; https://www.youtube.com/watch?v=KLlXCFG5TnA",
+      "set_b_videos": "https://www.youtube.com/watch?v=WnPLSRLSANE"
     },
     {
       "level": "Beginner",
@@ -2345,7 +2351,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Opposite-end two pointers, read/write compaction pointers, fixed-size sliding window",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_arrays.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/; https://www.geeksforgeeks.org/dsa/window-sliding-technique/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0q7vrFA_HEWcqRqMpCXzYAL; https://www.youtube.com/playlist?list=PLot-Xpze53leOBgcVsJBEGrHPd_7x_koV"
+      "youtube_videos": "https://www.youtube.com/watch?v=9kdHxplyl5I; https://www.youtube.com/watch?v=wvcQg43_V8U; https://www.youtube.com/watch?v=P1Ic85RarKY",
+      "set_a_videos": "https://www.youtube.com/watch?v=wvcQg43_V8U; https://www.youtube.com/watch?v=P1Ic85RarKY",
+      "set_b_videos": "https://www.youtube.com/watch?v=9kdHxplyl5I"
     },
     {
       "level": "Beginner",
@@ -2354,7 +2362,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Sorting O(n log n), binary search halving O(log n), lower-bound search",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_algo_binarysearch.php; https://www.w3schools.com/dsa/dsa_algo_linearsearch.php; https://www.w3schools.com/dsa/dsa_algo_mergesort.php; https://www.w3schools.com/dsa/dsa_algo_quicksort.php",
       "interactive_or_article": "https://visualgo.net/en/sorting",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF; https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ"
+      "youtube_videos": "https://www.youtube.com/watch?v=HGk_ypEuS24; https://www.youtube.com/watch?v=MHf6awe89xw; https://www.youtube.com/watch?v=K-RYzDZkzCI; https://www.youtube.com/watch?v=Cg_wWPHJ2Sk",
+      "set_a_videos": "https://www.youtube.com/watch?v=HGk_ypEuS24; https://www.youtube.com/watch?v=MHf6awe89xw; https://www.youtube.com/watch?v=K-RYzDZkzCI",
+      "set_b_videos": "https://www.youtube.com/watch?v=Cg_wWPHJ2Sk"
     },
     {
       "level": "Beginner",
@@ -2362,8 +2372,10 @@ window.ALGO_ARENA_DATA = {
       "week_theme": "Matrices, in-place edits and a mixed finale",
       "concepts_to_learn_first": "2D matrix indexing, in-place array flags, counting sort, simple greedy choices",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_algo_countingsort.php",
-      "interactive_or_article": "https://www.geeksforgeeks.org/dsa/matrix/; https://www.geeksforgeeks.org/dsa/greedy-algorithms/; https://neetcode.io/roadmap",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+      "interactive_or_article": "https://www.geeksforgeeks.org/dsa/matrix/; https://www.geeksforgeeks.org/dsa/greedy-algorithms/",
+      "youtube_videos": "https://www.youtube.com/watch?v=DzMT3bDgVn0; https://www.youtube.com/watch?v=N0MgLvceX7M; https://www.youtube.com/watch?v=Z0R2u6gd3GU",
+      "set_a_videos": "https://www.youtube.com/watch?v=DzMT3bDgVn0; https://www.youtube.com/watch?v=N0MgLvceX7M",
+      "set_b_videos": "https://www.youtube.com/watch?v=Z0R2u6gd3GU"
     },
     {
       "level": "Intermediate",
@@ -2372,7 +2384,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Prefix sum difference invariant, 0->-1 transformation, prefix/suffix products, Kadane's algorithm",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_hashmaps.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/; https://www.geeksforgeeks.org/dsa/largest-sum-contiguous-subarray/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0rENwdL0nEH0uGom9no0nyB; https://www.youtube.com/playlist?list=PLot-Xpze53ldVwtstag2TL4HQhAnC8ATf"
+      "youtube_videos": "https://www.youtube.com/watch?v=bNvIQI2wAjk; https://www.youtube.com/watch?v=AHZpyENo7k4; https://www.youtube.com/watch?v=xvNwoz-ufXA",
+      "set_a_videos": "https://www.youtube.com/watch?v=bNvIQI2wAjk",
+      "set_b_videos": "https://www.youtube.com/watch?v=AHZpyENo7k4; https://www.youtube.com/watch?v=xvNwoz-ufXA"
     },
     {
       "level": "Intermediate",
@@ -2381,7 +2395,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Greedy inward pointers, variable sliding window expand/shrink invariant, budget windows",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_arrays.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/; https://www.geeksforgeeks.org/dsa/window-sliding-technique/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0q7vrFA_HEWcqRqMpCXzYAL; https://www.youtube.com/playlist?list=PLot-Xpze53leOBgcVsJBEGrHPd_7x_koV"
+      "youtube_videos": "https://www.youtube.com/watch?v=UuiTKBwPgAo; https://www.youtube.com/watch?v=-zSxTJkcdAo; https://www.youtube.com/watch?v=3E4JBHSLpYk",
+      "set_a_videos": "https://www.youtube.com/watch?v=UuiTKBwPgAo",
+      "set_b_videos": "https://www.youtube.com/watch?v=-zSxTJkcdAo; https://www.youtube.com/watch?v=3E4JBHSLpYk"
     },
     {
       "level": "Intermediate",
@@ -2390,7 +2406,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Lower/upper bounds, 2D flattened binary search, rotated sorted array, binary search on answer",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_algo_binarysearch.php",
       "interactive_or_article": "https://neetcode.io/roadmap; https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF; https://www.youtube.com/playlist?list=PL_z_8CaSLPWeYfhtuKHj-9MpYb6XQJ_f2; https://www.youtube.com/playlist?list=PLot-Xpze53leNZQd0iINpD-MAhMOMzWvO"
+      "youtube_videos": "https://www.youtube.com/watch?v=Ber2pi2C0j0; https://www.youtube.com/watch?v=4sQL7R5ySUU; https://www.youtube.com/watch?v=5qGrJbHhqFs; https://www.youtube.com/watch?v=qyfekrNni90",
+      "set_a_videos": "https://www.youtube.com/watch?v=Ber2pi2C0j0; https://www.youtube.com/watch?v=4sQL7R5ySUU",
+      "set_b_videos": "https://www.youtube.com/watch?v=5qGrJbHhqFs; https://www.youtube.com/watch?v=qyfekrNni90"
     },
     {
       "level": "Intermediate",
@@ -2399,7 +2417,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Custom comparators, interval overlap merging, greedy reach and last-occurrence partitions",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_algo_quicksort.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/merging-intervals/; https://www.geeksforgeeks.org/dsa/greedy-algorithms/; https://visualgo.net/en/sorting",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pmWCl2nepwGDO05a0-7EfJ; https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O"
+      "youtube_videos": "https://www.youtube.com/watch?v=ogjf7ORKfd8; https://www.youtube.com/watch?v=44H3cEC2fFM; https://www.youtube.com/watch?v=A8NUOmlwOlM; https://www.youtube.com/watch?v=Yan0cv2cLy8",
+      "set_a_videos": "https://www.youtube.com/watch?v=ogjf7ORKfd8; https://www.youtube.com/watch?v=44H3cEC2fFM",
+      "set_b_videos": "https://www.youtube.com/watch?v=A8NUOmlwOlM; https://www.youtube.com/watch?v=Yan0cv2cLy8"
     },
     {
       "level": "Intermediate",
@@ -2408,7 +2428,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "LIFO stack design, auxiliary min tracking, monotonic stack, circular traversal, iterative bracket decoding",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_stacks.php",
       "interactive_or_article": "https://visualgo.net/en/list; https://www.geeksforgeeks.org/dsa/introduction-to-monotonic-stack-2/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pOd5zvVVSzgpo6BaCpHT9c; https://www.youtube.com/playlist?list=PL_z_8CaSLPWdeOezg68SKkeLN4-T_jNHd; https://www.youtube.com/playlist?list=PLot-Xpze53lfxD6l5pAGvCD4nPvWKU8Qo"
+      "youtube_videos": "https://www.youtube.com/watch?v=xwjS0iZhw4I; https://www.youtube.com/watch?v=NdDIaH91P0g; https://www.youtube.com/watch?v=iu0082c4HDE; https://www.youtube.com/watch?v=cTBiBSnjO3c; https://www.youtube.com/watch?v=7PrncD7v9YQ",
+      "set_a_videos": "https://www.youtube.com/watch?v=xwjS0iZhw4I; https://www.youtube.com/watch?v=NdDIaH91P0g; https://www.youtube.com/watch?v=iu0082c4HDE",
+      "set_b_videos": "https://www.youtube.com/watch?v=cTBiBSnjO3c; https://www.youtube.com/watch?v=7PrncD7v9YQ"
     },
     {
       "level": "Intermediate",
@@ -2417,7 +2439,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Base cases, call stack, choose/skip subsets, duplicate pruning, permutations, backtracking",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_timecomplexity_theory.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/; https://www.geeksforgeeks.org/dsa/backtracking-algorithms/; https://visualgo.net/en/recursion",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9; https://www.youtube.com/playlist?list=PLot-Xpze53lf5C3HSjCnyFghlW0G1HHXo"
+      "youtube_videos": "https://www.youtube.com/watch?v=yVdKa8dnKiE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=RIn3gOkbhQE; https://www.youtube.com/watch?v=s7AvT7cGdSo; https://www.youtube.com/watch?v=GBKI9VSKdGg; https://www.youtube.com/watch?v=3jvWodd7ht0",
+      "set_a_videos": "https://www.youtube.com/watch?v=yVdKa8dnKiE; https://www.youtube.com/watch?v=REOH22Xwdkk; https://www.youtube.com/watch?v=RIn3gOkbhQE",
+      "set_b_videos": "https://www.youtube.com/watch?v=s7AvT7cGdSo; https://www.youtube.com/watch?v=GBKI9VSKdGg; https://www.youtube.com/watch?v=3jvWodd7ht0"
     },
     {
       "level": "Advanced",
@@ -2426,7 +2450,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Modular prefix remainders, two-state running product, atMost(K) - atMost(K-1) reductions",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_hashmaps.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/; https://www.geeksforgeeks.org/dsa/window-sliding-technique/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0q7vrFA_HEWcqRqMpCXzYAL; https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+      "youtube_videos": "https://www.youtube.com/watch?v=frf7qxiN2qU; https://www.youtube.com/watch?v=XnMdNUkX6VM; https://www.youtube.com/watch?v=lXVy6YWFcRM; https://www.youtube.com/watch?v=j_QOv9OT9Og; https://www.youtube.com/watch?v=7wYGbV_LsX4",
+      "set_a_videos": "https://www.youtube.com/watch?v=frf7qxiN2qU; https://www.youtube.com/watch?v=XnMdNUkX6VM",
+      "set_b_videos": "https://www.youtube.com/watch?v=lXVy6YWFcRM; https://www.youtube.com/watch?v=j_QOv9OT9Og; https://www.youtube.com/watch?v=7wYGbV_LsX4"
     },
     {
       "level": "Advanced",
@@ -2435,7 +2461,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Peak slope halving, rotated with duplicates, parity binary search, max-min binary search on answer, 2-array median partition",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_algo_binarysearch.php",
       "interactive_or_article": "https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet; https://neetcode.io/practice",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF; https://www.youtube.com/playlist?list=PLot-Xpze53leNZQd0iINpD-MAhMOMzWvO"
+      "youtube_videos": "https://www.youtube.com/watch?v=cXxmbemS6XM; https://www.youtube.com/watch?v=w2G2W8l__pc; https://www.youtube.com/watch?v=AZOmHuHadxQ; https://www.youtube.com/watch?v=TXAuxeYBTdg; https://www.youtube.com/watch?v=q6IEA26hvXc",
+      "set_a_videos": "https://www.youtube.com/watch?v=cXxmbemS6XM; https://www.youtube.com/watch?v=w2G2W8l__pc; https://www.youtube.com/watch?v=AZOmHuHadxQ",
+      "set_b_videos": "https://www.youtube.com/watch?v=TXAuxeYBTdg; https://www.youtube.com/watch?v=q6IEA26hvXc"
     },
     {
       "level": "Advanced",
@@ -2444,7 +2472,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Span stacks, greedy lexicographic stack, contribution bounds (prev/next smaller), O(n) monotonic deque",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_data_queues.php",
       "interactive_or_article": "https://cp-algorithms.com/data_structures/stack_queue_modification.html; https://www.geeksforgeeks.org/dsa/introduction-to-monotonic-stack-2/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0pOd5zvVVSzgpo6BaCpHT9c; https://www.youtube.com/playlist?list=PL_z_8CaSLPWdeOezg68SKkeLN4-T_jNHd"
+      "youtube_videos": "https://www.youtube.com/watch?v=eay-zoSRkVc; https://www.youtube.com/watch?v=jmbuRzYPGrg; https://www.youtube.com/watch?v=v0e8p9JCgRc; https://www.youtube.com/watch?v=Bzat9vgD0fs; https://www.youtube.com/watch?v=DfljaUwZsOk",
+      "set_a_videos": "https://www.youtube.com/watch?v=eay-zoSRkVc; https://www.youtube.com/watch?v=jmbuRzYPGrg",
+      "set_b_videos": "https://www.youtube.com/watch?v=v0e8p9JCgRc; https://www.youtube.com/watch?v=Bzat9vgD0fs; https://www.youtube.com/watch?v=DfljaUwZsOk"
     },
     {
       "level": "Advanced",
@@ -2453,7 +2483,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Size-K min/max heaps, bucket frequency optimization, cooldown scheduling, two-heap median stream, sort + max-heap",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_timecomplexity_theory.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/binary-heap/; https://visualgo.net/en/heap",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PL_z_8CaSLPWdtY9W22VjnPxG30CXNZpI9; https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz; https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O"
+      "youtube_videos": "https://www.youtube.com/watch?v=hW8PrQrvMNc; https://www.youtube.com/watch?v=YPTqKIgVk-k; https://www.youtube.com/watch?v=XC4EotTewro; https://www.youtube.com/watch?v=XEmy13g1Qxc; https://www.youtube.com/watch?v=s8p8ukTyA2I; https://www.youtube.com/watch?v=itmhHWaHupI",
+      "set_a_videos": "https://www.youtube.com/watch?v=hW8PrQrvMNc; https://www.youtube.com/watch?v=YPTqKIgVk-k; https://www.youtube.com/watch?v=XC4EotTewro; https://www.youtube.com/watch?v=XEmy13g1Qxc",
+      "set_b_videos": "https://www.youtube.com/watch?v=s8p8ukTyA2I; https://www.youtube.com/watch?v=itmhHWaHupI"
     },
     {
       "level": "Advanced",
@@ -2462,7 +2494,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "Unique permutation pruning, combination duplicate skipping, 2D grid masking, IP segmentation, N-Queens diagonal sets",
       "w3schools_or_docs": "https://www.w3schools.com/dsa/dsa_intro.php",
       "interactive_or_article": "https://www.geeksforgeeks.org/dsa/backtracking-algorithms/; https://visualgo.net/en/recursion",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9; https://www.youtube.com/playlist?list=PLot-Xpze53lf5C3HSjCnyFghlW0G1HHXo"
+      "youtube_videos": "https://www.youtube.com/watch?v=qhBVWf0YafA; https://www.youtube.com/watch?v=rSA3t6BDDwg; https://www.youtube.com/watch?v=0snEunUacZY; https://www.youtube.com/watch?v=pfiQ_PS1g8E; https://www.youtube.com/watch?v=61tN4YEdiTM; https://www.youtube.com/watch?v=Ph95IHmRp5M",
+      "set_a_videos": "https://www.youtube.com/watch?v=qhBVWf0YafA; https://www.youtube.com/watch?v=rSA3t6BDDwg; https://www.youtube.com/watch?v=0snEunUacZY",
+      "set_b_videos": "https://www.youtube.com/watch?v=pfiQ_PS1g8E; https://www.youtube.com/watch?v=61tN4YEdiTM; https://www.youtube.com/watch?v=Ph95IHmRp5M"
     },
     {
       "level": "Advanced",
@@ -2471,7 +2505,9 @@ window.ALGO_ARENA_DATA = {
       "concepts_to_learn_first": "String multiplication simulation, expand-around-center palindromes, KMP prefix function (LPS), word-chunk sliding window",
       "w3schools_or_docs": "https://www.w3schools.com/python/python_strings.asp",
       "interactive_or_article": "https://cp-algorithms.com/string/prefix-function.html; https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/",
-      "youtube_playlists": "https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz; https://www.youtube.com/playlist?list=PLot-Xpze53lfJlNm5S0fq3AmoyugNGqPk"
+      "youtube_videos": "https://www.youtube.com/watch?v=XYQecbcd6_c; https://www.youtube.com/watch?v=4RACzI5-du8; https://www.youtube.com/watch?v=V5-7GzOfADQ",
+      "set_a_videos": "https://www.youtube.com/watch?v=XYQecbcd6_c",
+      "set_b_videos": "https://www.youtube.com/watch?v=4RACzI5-du8; https://www.youtube.com/watch?v=V5-7GzOfADQ"
     }
   ]
 };

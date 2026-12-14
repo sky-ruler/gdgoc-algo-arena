@@ -16,7 +16,7 @@ The goal is measurable skill growth: even complete beginners who start knowing o
 
 ## 2. Programme Objectives
 
-1. **Concept-First Learning:** Students study the week's topic via verified W3Schools tutorials, VisuAlgo interactive animations, GeeksforGeeks/CP-Algorithms references, and topic-specific YouTube playlists before solving problems.
+1. **Concept-First Learning:** Students study the week's topic via verified W3Schools tutorials, VisuAlgo interactive animations, GeeksforGeeks/CP-Algorithms references, and topic-specific YouTube walkthroughs mapped to Set A and Set B before solving problems.
 2. **Structured Weekly Practice (Set A & Set B):**
    - **Set A (3 problems):** Core pattern recognition and guided application of the week's topic.
    - **Set B (3 problems):** Variations and new contexts so students learn *when* and *why* to choose an algorithm.
