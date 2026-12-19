@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0.0",
   "meta": {
     "event": "Algo Arena",
     "organizer": "GDGoC ITER, SOA",
@@ -23,8 +24,33 @@
       "questions_per_set": 3,
       "questions_per_week": 6,
       "questions_per_level": 36,
-      "total_questions": 108
+      "total_questions": 108,
+      "unique_verified_resource_urls": 340
     }
+  },
+  "rules": {
+    "primary_key": "<level>:<slot> (e.g., Beginner:W1-A1); do not key by slot alone because W1-A1 exists once per level.",
+    "slot_order": [
+      "W{w}-A1",
+      "W{w}-A2",
+      "W{w}-A3",
+      "W{w}-B1",
+      "W{w}-B2",
+      "W{w}-B3"
+    ],
+    "set_roles": {
+      "A": "Core concept mastery (3 problems per week)",
+      "B": "Variations, disguised contexts, and pattern application (3 problems per week)"
+    },
+    "progression": [
+      "Difficulty is non-decreasing within each set: A1 <= A2 <= A3 and B1 <= B2 <= B3.",
+      "Hard problems appear exclusively in Advanced Set B (B3 is hardest; weeks with 2 Hards place them at B2 and B3).",
+      "In Intermediate, Easy warm-ups sit at the first slot(s) of the week (W1-A1..A2, W2-A1..A2, W3..W6-A1).",
+      "All 108 questions are strictly unique across all three tracks and 100% free-tier (premium=false)."
+    ],
+    "language_policy": "All concept and solution resources are language-independent or cover at least C++ and Java (plus Python where available).",
+    "ui_ux_recommendation": "Render week_foundation -> Set A concept_module -> A1..A3 -> Set B concept_module -> B1..B3. Keep learn_module visible upfront and fold approach + solution_module inside an expandable spoiler toggle.",
+    "audit_summary": "13/13 checks PASS; all 108 LeetCode metadata records verified via LeetCode GraphQL; all resource URLs verified live via YouTube oEmbed / HTTP 200."
   },
   "levels": [
     {
@@ -14136,6 +14162,2904 @@
           "url": "https://www.geeksforgeeks.org/dsa/find-starting-indices-substrings-string-s-made-concatenating-words-listl/"
         }
       }
+    }
+  ],
+  "resources_catalog": [
+    {
+      "url": "https://algo.monster/liteproblems/1365",
+      "label": "AlgoMonster: LC 1365 Smaller Than Current (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://algo.monster/liteproblems/1392",
+      "label": "AlgoMonster: LC 1392 Longest Happy Prefix (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://algo.monster/liteproblems/1480",
+      "label": "AlgoMonster: LC 1480 Running Sum (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://algo.monster/liteproblems/1732",
+      "label": "AlgoMonster: LC 1732 (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://algo.monster/liteproblems/278",
+      "label": "AlgoMonster: LC 278 First Bad Version (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://algo.monster/liteproblems/561",
+      "label": "AlgoMonster: LC 561 Array Partition (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://cp-algorithms.com/num_methods/binary_search.html",
+      "label": "CP-Algorithms: Binary Search Invariants",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html",
+      "label": "CP-Algorithms: Min Stack & Min Queue",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://cp-algorithms.com/string/prefix-function.html",
+      "label": "CP-Algorithms: Prefix Function & LPS Theory",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/matrix/",
+      "label": "GFG: 2D Matrix Traversal & Indexing (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/intersection-of-two-sorted-arrays/",
+      "label": "GFG: Array Intersection Methods (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/backtracking-algorithms/",
+      "label": "GFG: Backtracking Algorithms (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/binary-heap/",
+      "label": "GFG: Binary Heap & Priority Queue (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/binary-search/",
+      "label": "GFG: Binary Search Guide (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/binary-search-on-answer-tutorial-with-problems/",
+      "label": "GFG: Binary Search on Answer Pattern (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/longest-palindromic-substring/",
+      "label": "GFG: Center Expansion Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/print-pairs-anagrams-given-array-strings/",
+      "label": "GFG: Character Frequency Counting (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/find-the-next-greater-element-in-a-circular-array/",
+      "label": "GFG: Circular Next Greater Element (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/combinational-sum/",
+      "label": "GFG: Combination Reuse Backtracking (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/find-starting-indices-substrings-string-s-made-concatenating-words-listl/",
+      "label": "GFG: Concatenation of All Words (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/median-of-stream-of-integers-running-integers/",
+      "label": "GFG: Dual-Heap Median Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/java/java-program-for-equilibrium-index-of-an-array/",
+      "label": "GFG: Equilibrium Index Logic (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/greedy-algorithms/",
+      "label": "GFG: Greedy Algorithms Guide (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/largest-rectangular-area-in-a-histogram-using-stack/",
+      "label": "GFG: Histogram Nearest Smaller (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/find-duplicates-in-on-time-and-constant-extra-space/",
+      "label": "GFG: In-Place Array Sign-Flip Flags (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/",
+      "label": "GFG: Introduction to Recursion (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/",
+      "label": "GFG: KMP Prefix Function (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/majority-element/",
+      "label": "GFG: Majority Element & Counting (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/transpose-of-a-matrix/",
+      "label": "GFG: Matrix Transpose Concepts (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/maximum-product-subarray/",
+      "label": "GFG: Max Product Subarray Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/median-of-two-sorted-arrays-of-different-sizes/",
+      "label": "GFG: Median Two Sorted Arrays Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/merging-intervals/",
+      "label": "GFG: Merging Intervals Pattern (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/merge-two-sorted-arrays/",
+      "label": "GFG: Merging Sorted Arrays (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/minimum-value-to-be-added-to-the-prefix-sums-at-each-array-indices-to-make-them-positive/",
+      "label": "GFG: Min Positive Start Value (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/find-the-missing-number/",
+      "label": "GFG: Missing Number Methods (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/introduction-to-monotonic-stack-2/",
+      "label": "GFG: Monotonic Stack Guide (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/n-queen-problem-backtracking-3/",
+      "label": "GFG: N-Queens Constraint Pruning (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/design-and-implement-special-stack-data-structure/",
+      "label": "GFG: O(1) Min Stack Design (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/palindrome-string/",
+      "label": "GFG: Palindrome Validation (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/find-a-peak-in-a-given-array/",
+      "label": "GFG: Peak Slope Binary Search (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/evaluation-of-postfix-expression/",
+      "label": "GFG: Postfix Stack Evaluation (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/",
+      "label": "GFG: Prefix Sum Range & Modulo Tricks (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/understanding-prefix-sums/",
+      "label": "GFG: Prefix Sum Technique (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/priority-queue-set-1-introduction/",
+      "label": "GFG: Priority Queue Basics (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/move-zeroes-end-array/",
+      "label": "GFG: Read/Write Compaction (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/lexicographically-smallest-string-formed-by-removing-duplicates-using-stack/",
+      "label": "GFG: Remove Duplicate Letters (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/reverse-vowels-given-string/",
+      "label": "GFG: Reverse Vowels (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/search-an-element-in-a-sorted-and-pivoted-array/",
+      "label": "GFG: Rotated Sorted Search Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/sliding-window-maximum-maximum-of-all-subarrays-of-size-k/",
+      "label": "GFG: Sliding Window Max Deque (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/window-sliding-technique/",
+      "label": "GFG: Sliding Window Technique (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/smallest-alphabet-greater-than-a-given-character/",
+      "label": "GFG: Smallest Letter > Target (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/the-stock-span-problem/",
+      "label": "GFG: Stock Span Stack Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/palindrome-partitioning-dp-17/",
+      "label": "GFG: String Partitioning Concepts (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-exactly-equal-k/",
+      "label": "GFG: Subarrays with Exact Sum K (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/sum-of-all-odd-length-subarrays/",
+      "label": "GFG: Sum of Odd Length Subarrays (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/",
+      "label": "GFG: Two Pointers Technique (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dsa/2sum/",
+      "label": "GFG: Two Sum & Hash Lookup (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/two-sum",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/max-consecutive-ones-iii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1004",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/capacity-to-ship-packages-within-d-days",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1011",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/container-with-most-water",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 11",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/relative-sort-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1122",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/best-time-to-buy-and-sell-stock",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 121",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/count-number-of-nice-subarrays",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1248",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/valid-palindrome",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 125",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/palindrome-partitioning",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 131",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1343",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/evaluate-reverse-polish-notation",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 150",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/maximum-product-subarray",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 152",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/min-stack",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 155",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/find-peak-element",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 162",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/majority-element",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 169",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/letter-combinations-of-a-phone-number",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 17",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/merge-strings-alternately",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 1768",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/largest-number",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 179",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/valid-parentheses",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 20",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/isomorphic-strings",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 205",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/kth-largest-element-in-an-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 215",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/contains-duplicate",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 217",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/contains-duplicate-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 219",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/product-of-array-except-self",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 238",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/sliding-window-maximum",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 239",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/valid-anagram",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 242",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/remove-duplicates-from-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 26",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/missing-number",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 268",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/move-zeroes",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 283",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/find-median-from-data-stream",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 295",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/longest-substring-without-repeating-characters",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 3",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/range-sum-query-immutable",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 303",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/search-in-rotated-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 33",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/find-first-and-last-position-of-element-in-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 34",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/reverse-string",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 344",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/top-k-frequent-elements",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 347",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/search-insert-position",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 35",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/valid-perfect-square",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 367",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/ransom-note",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 383",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/first-unique-character-in-a-string",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 387",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/combination-sum",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 39",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/is-subsequence",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 392",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/decode-string",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 394",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/median-of-two-sorted-arrays",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 4",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/combination-sum-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 40",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/remove-k-digits",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 402",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/longest-palindrome",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 409",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/multiply-strings",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 43",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/find-all-numbers-disappeared-in-an-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 448",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/assign-cookies",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 455",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/permutations",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 46",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/permutations-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 47",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/max-consecutive-ones",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 485",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/longest-palindromic-substring",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 5",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/ipo",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 502",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/n-queens",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 51",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/continuous-subarray-sum",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 523",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/contiguous-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 525",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/maximum-subarray",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 53",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/single-element-in-a-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 540",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/jump-game",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 55",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/merge-intervals",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 56",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/subarray-sum-equals-k",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 560",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/insert-interval",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 57",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/task-scheduler",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 621",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/palindromic-substrings",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 647",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/valid-palindrome-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 680",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/binary-search",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 704",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/find-pivot-index",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 724",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/daily-temperatures",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 739",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/search-a-2d-matrix",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 74",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/partition-labels",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 763",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/subsets",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 78",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/word-search",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 79",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/search-in-rotated-sorted-array-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 81",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/largest-rectangle-in-histogram",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 84",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/transpose-matrix",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 867",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/koko-eating-bananas",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 875",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/merge-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 88",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/subsets-ii",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 90",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/online-stock-span",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 901",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/sort-array-by-parity",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 905",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/sum-of-subarray-minimums",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 907",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/restore-ip-addresses",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 93",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/binary-subarrays-with-sum",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 930",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/k-closest-points-to-origin",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 973",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/subarray-sums-divisible-by-k",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 974",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/squares-of-a-sorted-array",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 977",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://neetcode.io/solutions/subarrays-with-k-different-integers",
+      "label": "Multi-Lang Code (C++ / Java / Python): NeetCode LC 992",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_arrays_multi.asp",
+      "label": "W3Schools C++: 2D / Multi Arrays",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_arrays.asp",
+      "label": "W3Schools C++: Arrays",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_deque.asp",
+      "label": "W3Schools C++: Deque",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_maps.asp",
+      "label": "W3Schools C++: Maps (STL)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_queues.asp",
+      "label": "W3Schools C++: Queues & Priority Queues",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_functions_recursion.asp",
+      "label": "W3Schools C++: Recursion",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_algorithms.asp",
+      "label": "W3Schools C++: STL Sort & Algorithms",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_sets.asp",
+      "label": "W3Schools C++: Sets (STL)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_stacks.asp",
+      "label": "W3Schools C++: Stacks",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_strings.asp",
+      "label": "W3Schools C++: Strings",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/cpp/cpp_vectors.asp",
+      "label": "W3Schools C++: Vectors",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_data_arrays.php",
+      "label": "W3Schools DSA: Arrays (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_algo_binarysearch.php",
+      "label": "W3Schools DSA: Binary Search (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_algo_countingsort.php",
+      "label": "W3Schools DSA: Counting Sort (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_data_hashmaps.php",
+      "label": "W3Schools DSA: Hash Maps (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_data_hashsets.php",
+      "label": "W3Schools DSA: Hash Sets (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_theory_hashtables.php",
+      "label": "W3Schools DSA: Hash Tables Theory",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_intro.php",
+      "label": "W3Schools DSA: Introduction (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_algo_linearsearch.php",
+      "label": "W3Schools DSA: Linear Search (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_algo_mergesort.php",
+      "label": "W3Schools DSA: Merge Sort (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_data_queues.php",
+      "label": "W3Schools DSA: Queues (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_algo_quicksort.php",
+      "label": "W3Schools DSA: Quicksort (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_data_stacks.php",
+      "label": "W3Schools DSA: Stacks (Multi-Lang)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/dsa/dsa_timecomplexity_theory.php",
+      "label": "W3Schools DSA: Time Complexity",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_arrays_multi.asp",
+      "label": "W3Schools Java: 2D / Multi Arrays",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_algorithms.asp",
+      "label": "W3Schools Java: Algorithms",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_arraylist.asp",
+      "label": "W3Schools Java: ArrayList",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_arrays.asp",
+      "label": "W3Schools Java: Arrays",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_advanced_sorting.asp",
+      "label": "W3Schools Java: Comparators & Custom Sorting",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_data_structures.asp",
+      "label": "W3Schools Java: Data Structures Overview",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_hashmap.asp",
+      "label": "W3Schools Java: HashMap",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_hashset.asp",
+      "label": "W3Schools Java: HashSet",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_recursion.asp",
+      "label": "W3Schools Java: Recursion",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc"
+      ]
+    },
+    {
+      "url": "https://www.w3schools.com/java/java_strings.asp",
+      "label": "W3Schools Java: Strings",
+      "kind": "article_or_doc",
+      "roles": [
+        "week_foundation_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://walkccc.me/LeetCode/problems/350/",
+      "label": "Walkccc: LC 350 Solution (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://walkccc.me/LeetCode/problems/509/",
+      "label": "Walkccc: LC 509 Fibonacci (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/kadanes-algorithm",
+      "label": "takeUforward: Kadane's Algorithm (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/magnetic-force-between-two-balls",
+      "label": "takeUforward: Magnetic Force (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/maximum-average-subarray-i",
+      "label": "takeUforward: Max Average Subarray (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/minimum-days-to-make-m-bouquets",
+      "label": "takeUforward: Min Days Bouquets (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/next-greater-element",
+      "label": "takeUforward: Monotonic NGE Concept (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/prefix-sum-introduction-range-sum-query",
+      "label": "takeUforward: Prefix Sum Queries (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_b_concept_doc",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://takeuforward.org/practice/dsa/reverse-words-in-a-given-string",
+      "label": "takeUforward: Reverse Words in String (C++/Java/Py)",
+      "kind": "article_or_doc",
+      "roles": [
+        "question_solution_doc"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DKCbsiDBN6c",
+      "label": "Concept (Agnostic): Backtracking State-Space Trees (Abdul Bari)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uiz0IxPCUeU",
+      "label": "Concept (Agnostic): Binary Search Ceil / Upper Target (Aditya Verma)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j7NodO9HIbk",
+      "label": "Concept (Agnostic): Binary Search Pattern & Variants (Aditya Verma)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bDPtZO_Skyc",
+      "label": "Concept (Agnostic): Greedy Algorithm Introduction (Apna College)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hW8PrQrvMNc",
+      "label": "Concept (Agnostic): Heap / Priority Queue Identification (Aditya Verma)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V5-7GzOfADQ",
+      "label": "Concept (Agnostic): KMP String Matching & LPS Array (Abdul Bari)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vSP7Qgprs7A",
+      "label": "Concept (Agnostic): Prefix Sum Algorithm Explained (SCALER)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_b_concept_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XHjrJHNYUm4",
+      "label": "Concept (Agnostic): Recursion & Call Stack Theory (Abdul Bari)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HGk_ypEuS24",
+      "label": "Concept (Agnostic): Sorting Fundamentals (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=P1bAPZg5uaE",
+      "label": "Concept (Agnostic): Stack Pattern Identification (Aditya Verma)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FPu9Uld7W-E",
+      "label": "Concept (Agnostic): Time & Space Complexity (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "week_foundation_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lBL8327gq8I",
+      "label": "Concept (C++): 2D Arrays & Matrix Indexing (Apna College)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Wdjr6uoZ0e0",
+      "label": "Concept (C++): Char Arrays, Strings & Counting (CodeHelp)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Eht8pA9Qz58",
+      "label": "Concept (C++): Custom Comparators & Sorting (codestorywithMIK)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=37E9ckMDdTk",
+      "label": "Concept (C++/Java): Array Traversal & Scanning (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eQCS_v3bw0Q",
+      "label": "Concept (C++/Java): Backtracking Recursion Templates (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_b_concept_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MHf6awe89xw",
+      "label": "Concept (C++/Java): Binary Search Introduction (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=un6PLygfXrA",
+      "label": "Concept (C++/Java): Functional Recursion Trees (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=II6ziNnub1Q",
+      "label": "Concept (C++/Java): Greedy Interval Ordering Logic (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KEs5UyBJ39g",
+      "label": "Concept (C++/Java): Hashing, Maps & Sets Theory (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_b_concept_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=N0MgLvceX7M",
+      "label": "Concept (C++/Java): In-Place Array / Matrix Flagging (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AxNNVECce8c",
+      "label": "Concept (C++/Java): Include / Skip Decision Trees (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AHZpyENo7k4",
+      "label": "Concept (C++/Java): Kadane's Running Best Algorithm (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_a_concept_video",
+        "set_b_concept_video",
+        "week_foundation_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tqQ5fTamIN4",
+      "label": "Concept (C++/Java): LIFO Stack Mechanics & Design (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6zhGS79oQ4k",
+      "label": "Concept (C++/Java): Lower Bound & Upper Bound (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "set_b_concept_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=e7XQLtOQM3I",
+      "label": "Concept (C++/Java): Monotonic Stack / Next Greater (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=frf7qxiN2qU",
+      "label": "Concept (C++/Java): Prefix Sum + Hash Map Pattern (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zMdbdGJNlh4",
+      "label": "Concept (C++/Java): Previous & Nearest Smaller Bounds (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wvcQg43_V8U",
+      "label": "Concept (C++/Java): Read/Write & Partition Pointers (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9kdHxplyl5I",
+      "label": "Concept (C++/Java): Two Pointers & Sliding Window Intro (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WJaij9ffOIY",
+      "label": "Concept (C++/Java): Variable Sliding Window Template (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tp8JIuCXBaU",
+      "label": "Concept (C++/Java/Py): In-Place Partitioning Sorting (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=18Zt5I4S45o",
+      "label": "Concept (Java): 2D Arrays & Matrix Indexing (Apna College)",
+      "kind": "video",
+      "roles": [
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=f6UU7V3szVw",
+      "label": "Concept (Java): Binary Search Theory + Code (Kunal Kushwaha)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=n60Dn0UsbEk",
+      "label": "Concept (Java): Intro to Arrays & Loops (Kunal Kushwaha)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zL1DPZ0Ovlo",
+      "label": "Concept (Java): Strings & Character Operations (Kunal Kushwaha)",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Z6GXrVGQ0zs",
+      "label": "Concept (Java/Agnostic): Fixed-Size Sliding Window Template",
+      "kind": "video",
+      "roles": [
+        "question_learn_video",
+        "week_foundation_video",
+        "set_b_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ogjf7ORKfd8",
+      "label": "Concept (Pseudocode): Merge Sort & Divide-Conquer (takeUforward)",
+      "kind": "video",
+      "roles": [
+        "week_foundation_video",
+        "set_a_concept_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UXDSeD9mN-k",
+      "label": "Solution Video: LC 1 Two Sum — takeUforward (C++/Java Intuition)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3E4JBHSLpYk",
+      "label": "Solution Video: LC 1004 Max Consecutive Ones III — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ER_oLmdc-nw",
+      "label": "Solution Video: LC 1011 Capacity To Ship Packages Within D Days — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UuiTKBwPgAo",
+      "label": "Solution Video: LC 11 Container With Most Water — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OPvcR1e4lfg",
+      "label": "Solution Video: LC 1122 Relative Sort Array — NeetCodeIO",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eMSfBgbiEjk",
+      "label": "Solution Video: LC 121 Best Time to Buy and Sell Stock — takeUforward (C++ | Java)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j_QOv9OT9Og",
+      "label": "Solution Video: LC 1248 Count Number of Nice Subarrays — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jJXJ16kPFWg",
+      "label": "Solution Video: LC 125 Valid Palindrome — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WBgsABoClE0",
+      "label": "Solution Video: LC 131 Palindrome Partitioning — takeUforward (C++ | Java)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=D8B4tKxMTnY",
+      "label": "Solution Video: LC 1343 Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CKSdHsQyPYk",
+      "label": "Solution Video: LC 1365 How Many Numbers Are Smaller Than the Current Number — Algorithms Made Easy",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JEpzIoudXVo",
+      "label": "Solution Video: LC 1392 Longest Happy Prefix — Raman Bhari (KMP LPS Table)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SUagl73pWuY",
+      "label": "Solution Video: LC 1413 Minimum Value to Get Positive Step by Step Sum — Coding Decoded",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fFJaIDUKDoA",
+      "label": "Solution Video: LC 1480 Running Sum of 1d Array — Knowledge Center (C++, Java, Python)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TXAuxeYBTdg",
+      "label": "Solution Video: LC 1482 Minimum Number of Days to Make m Bouquets — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iu0082c4HDE",
+      "label": "Solution Video: LC 150 Evaluate Reverse Polish Notation — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-ggUxN7bFjU",
+      "label": "Solution Video: LC 151 Reverse Words in a String — Cracking FAANG",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lXVy6YWFcRM",
+      "label": "Solution Video: LC 152 Maximum Product Subarray — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qkLl7nAwDPo",
+      "label": "Solution Video: LC 155 Min Stack — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MXnZPSPqkBM",
+      "label": "Solution Video: LC 1552 Magnetic Force Between Two Balls — Aryan Mittal",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=J5IIH35EBVE",
+      "label": "Solution Video: LC 1588 Sum of All Odd Length Subarrays — Nate Santti (Java + Intuition)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kMzJy9es7Hc",
+      "label": "Solution Video: LC 162 Find Peak Element — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nP_ns3uSh80",
+      "label": "Solution Video: LC 169 Majority Element — takeUforward (Moore's Voting Intuition)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0snEunUacZY",
+      "label": "Solution Video: LC 17 Letter Combinations of a Phone Number — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Zk4xdYn6WBk",
+      "label": "Solution Video: LC 1732 Find the Highest Altitude — Super Lazy Coder (Intuition + Code)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LECWOvTo-Sc",
+      "label": "Solution Video: LC 1768 Merge Strings Alternately — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WDx6Y4i4xJ8",
+      "label": "Solution Video: LC 179 Largest Number — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WTzjTskDFMg",
+      "label": "Solution Video: LC 20 Valid Parentheses — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7yF-U1hLEqQ",
+      "label": "Solution Video: LC 205 Isomorphic Strings — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XEmy13g1Qxc",
+      "label": "Solution Video: LC 215 Kth Largest Element in an Array — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3OamzN90kPg",
+      "label": "Solution Video: LC 217 Contains Duplicate — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ypn0aZ0nrL4",
+      "label": "Solution Video: LC 219 Contains Duplicate II — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bNvIQI2wAjk",
+      "label": "Solution Video: LC 238 Product of Array Except Self — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CZQGRp93K4k",
+      "label": "Solution Video: LC 239 Sliding Window Maximum — takeUforward (Monotonic Deque)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9UtInBqnCgA",
+      "label": "Solution Video: LC 242 Valid Anagram — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DEJAZBq0FDA",
+      "label": "Solution Video: LC 26 Remove Duplicates from Sorted Array — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WnPLSRLSANE",
+      "label": "Solution Video: LC 268 Missing Number — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vnfGi-ucwTE",
+      "label": "Solution Video: LC 278 First Bad Version — Greg Hogg (Binary Search)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aayNRwUN3Do",
+      "label": "Solution Video: LC 283 Move Zeroes — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=itmhHWaHupI",
+      "label": "Solution Video: LC 295 Find Median from Data Stream — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wiGpQwVHdE0",
+      "label": "Solution Video: LC 3 Longest Substring Without Repeating Characters — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=taYRJf-M25I",
+      "label": "Solution Video: LC 30 Substring with Concatenation of All Words — Techdose",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2pndAmo_sMA",
+      "label": "Solution Video: LC 303 Range Sum Query - Immutable — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rU5p0MRm5zU",
+      "label": "Solution Video: LC 316 Remove Duplicate Letters — codestorywithMIK",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5qGrJbHhqFs",
+      "label": "Solution Video: LC 33 Search in Rotated Sorted Array — takeUforward (BS-4)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hjR1IYVx9lY",
+      "label": "Solution Video: LC 34 Find First and Last Position of Element in Sorted Array — takeUforward (BS-3)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=_d0T_2Lk2qA",
+      "label": "Solution Video: LC 344 Reverse String — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pqzvpK8zTHU",
+      "label": "Solution Video: LC 345 Reverse Vowels of a String — codestorywithMIK",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YPTqKIgVk-k",
+      "label": "Solution Video: LC 347 Top K Frequent Elements — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K-RYzDZkzCI",
+      "label": "Solution Video: LC 35 Search Insert Position — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gRpn4pyXf8I",
+      "label": "Solution Video: LC 350 Intersection of Two Arrays II — codestorywithMIK",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Cg_wWPHJ2Sk",
+      "label": "Solution Video: LC 367 Valid Perfect Square — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5tkofg3RXOg",
+      "label": "Solution Video: LC 383 Ransom Note — Nikhil Lohia (Array & HashMap)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rBENYgWy3xU",
+      "label": "Solution Video: LC 387 First Unique Character in a String — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OyZFFqQtu98",
+      "label": "Solution Video: LC 39 Combination Sum — takeUforward (C++ | Java)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=99RVfqklbCE",
+      "label": "Solution Video: LC 392 Is Subsequence — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qB0zZpBJlh8",
+      "label": "Solution Video: LC 394 Decode String — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=q6IEA26hvXc",
+      "label": "Solution Video: LC 4 Median of Two Sorted Arrays — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=G1fRTGRxXU8",
+      "label": "Solution Video: LC 40 Combination Sum II — takeUforward (Java | C++)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cFabMOnJaq0",
+      "label": "Solution Video: LC 402 Remove K Digits — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DSEng0xILV4",
+      "label": "Solution Video: LC 409 Longest Palindrome — codestorywithMIK (3 Approaches)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1vZswirL8Y8",
+      "label": "Solution Video: LC 43 Multiply Strings — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8i-f24YFWC4",
+      "label": "Solution Video: LC 448 Find All Numbers Disappeared in an Array — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DIX2p7vb9co",
+      "label": "Solution Video: LC 455 Assign Cookies — takeUforward (Striver)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YK78FU5Ffjw",
+      "label": "Solution Video: LC 46 Permutations — takeUforward (Recursion Approach)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qhBVWf0YafA",
+      "label": "Solution Video: LC 47 Permutations II — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bYWLJb3vCWY",
+      "label": "Solution Video: LC 485 Max Consecutive Ones — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XYQecbcd6_c",
+      "label": "Solution Video: LC 5 Longest Palindromic Substring — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1IUzNJ6TPEM",
+      "label": "Solution Video: LC 502 IPO — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7PrncD7v9YQ",
+      "label": "Solution Video: LC 503 Next Greater Element II — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kvRjNm4rVBE",
+      "label": "Solution Video: LC 509 Fibonacci Number — takeUforward (C++/Java Recursion)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=i05Ju7AftcM",
+      "label": "Solution Video: LC 51 N-Queens — takeUforward (Backtracking)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OKcrLfR-8mE",
+      "label": "Solution Video: LC 523 Continuous Subarray Sum — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=agB1LyObUNE",
+      "label": "Solution Video: LC 525 Contiguous Array — NeetCodeIO",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5WZl3MMT0Eg",
+      "label": "Solution Video: LC 53 Maximum Subarray — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HGtqdzyUJ3k",
+      "label": "Solution Video: LC 540 Single Element in a Sorted Array — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Yan0cv2cLy8",
+      "label": "Solution Video: LC 55 Jump Game — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2JzRBPFYbKE",
+      "label": "Solution Video: LC 56 Merge Intervals — takeUforward (C++/Java)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fFVZt-6sgyo",
+      "label": "Solution Video: LC 560 Subarray Sum Equals K — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PFf13GkT8lc",
+      "label": "Solution Video: LC 561 Array Partition — CodingNinja",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=A8NUOmlwOlM",
+      "label": "Solution Video: LC 57 Insert Interval — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=s8p8ukTyA2I",
+      "label": "Solution Video: LC 621 Task Scheduler — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=56TxHMG0qhQ",
+      "label": "Solution Video: LC 643 Maximum Average Subarray I — Nikhil Lohia (Animated Sliding Window)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4RACzI5-du8",
+      "label": "Solution Video: LC 647 Palindromic Substrings — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JrxRYBwG6EI",
+      "label": "Solution Video: LC 680 Valid Palindrome II — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=s4DPM8ct1pI",
+      "label": "Solution Video: LC 704 Binary Search — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=u89i60lYx8U",
+      "label": "Solution Video: LC 724 Find Pivot Index — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c",
+      "label": "Solution Video: LC 739 Daily Temperatures — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ber2pi2C0j0",
+      "label": "Solution Video: LC 74 Search a 2D Matrix — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=r_OXaGsGIp4",
+      "label": "Solution Video: LC 744 Find Smallest Letter Greater Than Target — OBrutus",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=B7m8UmZE-vw",
+      "label": "Solution Video: LC 763 Partition Labels — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=REOH22Xwdkk",
+      "label": "Solution Video: LC 78 Subsets — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pfiQ_PS1g8E",
+      "label": "Solution Video: LC 79 Word Search — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oUnF7o88_Xc",
+      "label": "Solution Video: LC 81 Search in Rotated Sorted Array II — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zx5Sw9130L0",
+      "label": "Solution Video: LC 84 Largest Rectangle in Histogram — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DzMT3bDgVn0",
+      "label": "Solution Video: LC 867 Transpose Matrix — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qyfekrNni90",
+      "label": "Solution Video: LC 875 Koko Eating Bananas — takeUforward (BS-12)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=P1Ic85RarKY",
+      "label": "Solution Video: LC 88 Merge Sorted Array — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Vn2v6ajA7U0",
+      "label": "Solution Video: LC 90 Subsets II — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=slYh0ZNEqSw",
+      "label": "Solution Video: LC 901 Online Stock Span — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QC4c9fyr8As",
+      "label": "Solution Video: LC 905 Sort Array By Parity — NeetCodeIO",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=v0e8p9JCgRc",
+      "label": "Solution Video: LC 907 Sum of Subarray Minimums — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=61tN4YEdiTM",
+      "label": "Solution Video: LC 93 Restore IP Addresses — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XnMdNUkX6VM",
+      "label": "Solution Video: LC 930 Binary Subarrays With Sum — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rI2EBUEMfTk",
+      "label": "Solution Video: LC 973 K Closest Points to Origin — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bcXy-T4Sc3E",
+      "label": "Solution Video: LC 974 Subarray Sums Divisible by K — NeetCodeIO (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FPCZsG_AkUg",
+      "label": "Solution Video: LC 977 Squares of a Sorted Array — NeetCode (Visual Dry-Run + Walkthrough)",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7wYGbV_LsX4",
+      "label": "Solution Video: LC 992 Subarrays with K Different Integers — take U forward",
+      "kind": "video",
+      "roles": [
+        "question_solution_video"
+      ]
+    },
+    {
+      "url": "https://visualgo.net/en/heap",
+      "label": "VisuAlgo: Binary Heap Visualizer",
+      "kind": "visualizer",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://visualgo.net/en/hashtable",
+      "label": "VisuAlgo: Interactive Hash Table Visualizer",
+      "kind": "visualizer",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://visualgo.net/en/recursion",
+      "label": "VisuAlgo: Recursion Tree Visualizer",
+      "kind": "visualizer",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
+    },
+    {
+      "url": "https://visualgo.net/en/sorting",
+      "label": "VisuAlgo: Sorting Algorithms Visualizer",
+      "kind": "visualizer",
+      "roles": [
+        "question_learn_doc",
+        "week_article_or_visualizer",
+        "set_a_concept_doc"
+      ]
+    },
+    {
+      "url": "https://visualgo.net/en/list",
+      "label": "VisuAlgo: Stack, Queue & Deque Visualizer",
+      "kind": "visualizer",
+      "roles": [
+        "week_article_or_visualizer",
+        "set_a_concept_doc",
+        "set_b_concept_doc"
+      ]
     }
   ]
 }
